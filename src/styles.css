@@ -1,0 +1,23 @@
+:root{ --bg:#071328; --card:#0f1724; --muted:#94a3b8; --accent:#0ea5a4; --text:#e6eef6 }
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(180deg,var(--bg),#031528);color:var(--text);font-family:Inter,system-ui,Arial;margin:0}
+.app-root{max-width:1000px;margin:20px auto;padding:16px}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:12px;background:rgba(255,255,255,0.02);border-radius:10px}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:56px;height:56px;border-radius:12px;object-fit:cover}
+.titles h1{margin:0;font-size:20px}
+.tag{font-size:12px;color:var(--muted)}
+.main{margin-top:16px}
+.foot{text-align:center;margin-top:18px;color:var(--muted)}
+
+/* Chat */
+.chat-card{background:var(--card);padding:14px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.6)}
+.messages{max-height:62vh;overflow:auto;padding:8px;display:flex;flex-direction:column;gap:10px}
+.msg{padding:10px;border-radius:8px;max-width:80%}
+.msg.user{background:linear-gradient(90deg,#06262b,#08353b);margin-left:auto}
+.msg.assistant{background:linear-gradient(90deg,#07172b,#0b2940);margin-right:auto}
+.controls{display:flex;gap:8px;margin-top:12px}
+.controls input[type="text"]{flex:1;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:var(--text)}
+.controls input[type="file"]{color:var(--text)}
+.controls button{background:var(--accent);border:none;padding:10px 14px;border-radius:8px;color:#012;cursor:pointer}
+.small{font-size:12px;color:var(--muted)}
